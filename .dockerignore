@@ -1,0 +1,10 @@
+.venv/
+data/
+logs/
+__pycache__/
+*.pyc
+.pytest_cache/
+.git/
+tests/
+PFLICHTENHEFT_YOULO.md
+Start_YOULO.bat

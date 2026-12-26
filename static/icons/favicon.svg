@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="yBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1D1238"/>
+      <stop offset="1" stop-color="#0E081C"/>
+    </linearGradient>
+    <linearGradient id="yViolet" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#B565FF"/>
+      <stop offset="1" stop-color="#9D50FF"/>
+    </linearGradient>
+    <linearGradient id="yMint" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1DE9B6"/>
+      <stop offset="1" stop-color="#00E5B0"/>
+    </linearGradient>
+    <linearGradient id="ySpark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#E9FFF9"/>
+      <stop offset="1" stop-color="#1DE9B6"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="128" height="128" rx="30" fill="url(#yBg)"/>
+  <circle cx="62" cy="72" r="33" fill="none" stroke="url(#yViolet)" stroke-width="12"/>
+  <path d="M32 36 L62 69 L92 36" fill="none" stroke="#150D29" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M62 69 L62 103" fill="none" stroke="#150D29" stroke-width="22" stroke-linecap="round"/>
+  <path d="M32 36 L62 69 L92 36" fill="none" stroke="url(#yMint)" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M62 69 L62 103" fill="none" stroke="url(#yMint)" stroke-width="12" stroke-linecap="round"/>
+  <path d="M101 12 C102.4 21 105 23.6 114 25 C105 26.4 102.4 29 101 38 C99.6 29 97 26.4 88 25 C97 23.6 99.6 21 101 12 Z" fill="url(#ySpark)"/>
+  <circle cx="112" cy="38" r="2.6" fill="#1DE9B6"/>
+</svg>
